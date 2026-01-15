@@ -1,6 +1,6 @@
-# NutriScan 🍏
+# NutriScan🍏
 
-NutriScan empowers users to make healthier, informed food choices through barcode scanning, intelligent search, healthier alternatives, and community-driven data contributions. 🌱 It translates complex food information into simple, actionable insights to help users shift their daily habits for the better. 🌟
+NutriScan empowers users to make healthier, informed food choices through barcode scanning, intelligent search, healthier alternatives, and community-driven data contributions. 🌱 It translates complex food information into simple, actionable insights to help users shift their daily habits for the better.🌟
 
 
 ---
